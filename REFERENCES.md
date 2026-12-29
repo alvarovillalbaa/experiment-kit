@@ -6,3 +6,4 @@
 - [Blueprint](docs/specs/blueprint.md)
 - [Original inputs and provenance](SOURCES.md)
 - [Evidence limits](GAPS.md)
+- [LLM run card template](examples/llm/llm_run_card.yaml)
