@@ -1,9 +1,9 @@
 """Explicit validation profiles; this command does not execute experiments."""
 import argparse
-import json
 import sys
 
 from . import validate_record, validate_spec
+from .json_input import decode_json
 
 
 def main(argv=None):
@@ -13,11 +13,11 @@ def main(argv=None):
     args = parser.parse_args(argv)
     try:
         with open(args.spec, encoding="utf-8") as handle:
-            spec = json.load(handle)
+            spec = decode_json(handle.read())
         if not isinstance(spec, dict):
             raise ValueError("spec must be a JSON object")
         issues = (validate_spec if args.profile == "llm" else validate_record)(spec)
-    except (OSError, ValueError) as exc:
+    except (OSError, ValueError, RecursionError) as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         return 2
     for issue in issues:

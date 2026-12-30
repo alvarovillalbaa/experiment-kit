@@ -1,6 +1,6 @@
 # experiment-kit
 
-Last updated: 2026-11-10
+Last updated: 2026-11-20
 
 Validate reproducible research records independently of training frameworks.
 
@@ -18,7 +18,26 @@ python3 examples/quickstart.py
 
 No sibling checkout, GPU, account, database, or network service is needed for these examples.
 
+Both CLI profiles read UTF-8 JSON and reject duplicate object names,
+non-finite numbers and nonzero literals that round to zero before
+profile validation. The input lock uses the same decoder.
+[JSON interpretation and record identity](docs/references/theory.md#a-byte-document-must-resolve-to-one-set-of-declarations)
+
+The [input lock](docs/specs/input-lock-v1.md) binds exact record bytes
+and the declared inputs to explicit byte observations. Use it with a
+caller-selected verifier. Lab's [B03 evidence replay](../lab/docs/results/2026/11-19/b03-evidence-replay.md)
+checks the handoff with Research Artifacts.
+Use the [locked input reader](docs/specs/input-lock-v1.md#read-exact-locked-payloads)
+to check the selected bytes under a caller-supplied aggregate budget before
+passing them to a consumer.
+
 ## Ownership
+
+Read [records, validation, and reproducibility](docs/references/theory.md) for
+the reasoning behind the two profiles. [Tests](tests/README.md) describe shape,
+quantity, and CLI checks, including their limits.
+The [legacy LLM spec contract](docs/specs/legacy-llm-spec.md) lists the
+recognized fields and explains how to read a successful validation.
 
 Common experiment metadata and the separate legacy LLM spec profile.
 
