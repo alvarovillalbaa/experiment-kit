@@ -32,8 +32,10 @@ Outside this component: Dataset processing, model execution, scheduling, or scor
 
 Use independently, or register a pinned version in [Lab](https://github.com/alvarovillalbaa/lab). A dependency on Lab is never required. Libraries connect through declared dependencies or explicit artifact/job interfaces.
 
-[Specification and next work](docs/specs/README.md) · [Extraction provenance](docs/sources/lab-provenance.json)
+[Specification and next work](docs/specs/README.md) · [Extraction provenance](docs/provenance/lab-provenance.json)
 
 MIT applies to the code and authored documentation in this repository. External datasets, model weights, provider services, and third-party projects retain their own terms.
 
 `validate_record` checks common record v1; `validate_spec` retains the legacy LLM profile. Common records require schema_version, experiment_id, kind, objective, code_ref, seed, inputs (URI/SHA-256 pairs), and resources (device/GPU count). They do not execute code or verify remote input bytes. LLM example configs are frozen test fixtures; integrated experiment configurations are maintained in Lab.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
