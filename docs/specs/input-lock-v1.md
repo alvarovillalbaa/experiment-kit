@@ -69,7 +69,7 @@ establishes the identity of the returned payloads. Verification of an entire
 archive is a separate adapter operation, including when its observations
 are passed for comparison. The higher-level consumer checks the
 recipe, code identity and suitability of the returned inputs for its operation.
-[Lab's compact B03 replay](../../../lab/experiments/b03_evidence/README.md#replay-with-fewer-retained-payloads)
+Lab's compact B03 replay (local Lab record `experiments/b03_evidence/README.md`)
 
 ## Observation CLI
 

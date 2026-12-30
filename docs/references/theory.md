@@ -20,7 +20,7 @@ An execution envelope can carry its own identifier alongside the common
 record. A consumer that sends both declarations should check that they name
 the same execution before using either as an external key. Record shape
 validation alone cannot check a second value that lives outside the record.
-[Lab to Open Evals example](../../../lab/docs/references/open-evals-integration.md#bind-a-trace-to-one-record-and-interval)
+[Lab to Open Evals example](https://github.com/alvarovillalbaa/ai-lab/blob/main/docs/references/open-evals-integration.md#bind-a-trace-to-one-record-and-interval)
 
 ## Bind declared and observed inputs
 
@@ -130,7 +130,7 @@ declarations intact and still change its identity. In-memory validators
 check the mapping their caller supplies. The CLI reports input/read
 errors as exit 2 and profile validation issues as exit 1.
 [CLI tests](../../tests/integration/test_cli_contract.py)
-[Worked pricing handoff](../../../lab/experiments/legacy_spec_handoff/README.md#keep-explicit-zero-distinct-from-a-rounded-zero)
+Worked pricing handoff (local Lab record `experiments/legacy_spec_handoff/README.md`)
 
 ## A valid archive can still carry the wrong inputs
 
@@ -154,13 +154,13 @@ both declarations, including their agreement on size, against the complete
 pinned lock. It verifies the bytes returned for the selected role. In compact
 B03 replay, the archive adapter separately checks all archived objects before
 Experiment Kit hands the selected operands to the metric calculation.
-[Compact B03 replay](../../../lab/experiments/b03_evidence/README.md#replay-with-fewer-retained-payloads)
+Compact B03 replay (local Lab record `experiments/b03_evidence/README.md`)
 
 A successful locked read supplies exact operands to a consumer. The Lab
 checkpoint experiment separately verifies the declared recipe, replays the
 codec and resumes the trainers from reconstructed optimizer bytes. Those
 steps establish replay behavior beyond transport and identity checks.
-[Worked Lab example](../../../lab/docs/results/2026/11-20/checkpoint-delta-lock.md)
+Worked Lab example (local Lab record `docs/results/2026/11-20/checkpoint-delta-lock.md`)
 
 ### Compare the observed inventory before selecting inputs
 
@@ -177,7 +177,7 @@ The independent pin identifies the intended lock, the observations
 identify the payloads seen in the archive, and selected byte checks
 verify what the payload reader actually returns. The three can therefore
 disagree at different points in a handoff.
-[Lab regression and verification](../../../lab/docs/results/2026/11-20/locked-input-inventory-preflight.md)
+Lab regression and verification (local Lab record `docs/results/2026/11-20/locked-input-inventory-preflight.md`)
 
 ## Limits and next proof
 
