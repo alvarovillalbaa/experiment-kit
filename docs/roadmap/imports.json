@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "imports": [
+    {
+      "source": "alvarovillalbaa/research-artifacts",
+      "subdirectory": "packages/research-artifacts",
+      "main": {
+        "commit": "d6c847372b2a4048f4e4c919a1740518263319e7",
+        "tree": "88716076024548d0819efe863a24a47dbf20a2be",
+        "files": 9
+      },
+      "review": {
+        "commit": "91b357d46613e3bb22a86f4a275ced4ecfa353b4",
+        "tree": "ff25a820e44ad32a19256e975545046d4fb08372",
+        "files": 13
+      },
+      "open_pr": "https://github.com/alvarovillalbaa/research-artifacts/pull/1"
+    }
+  ]
+}

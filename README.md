@@ -10,6 +10,14 @@ Validate reproducible research records independently of training frameworks.
 
 **Status: implemented.** A standard-library Python 3.11+ library and CLI are present. Wheel construction and independent installation passed on Python 3.14.7; see the [installed acceptance receipt](docs/results/2026/11-10/installed-package.json).
 
+## Records and artifact integrity
+
+[research-artifacts](packages/research-artifacts/README.md) is the specification for an optional resolver. Record validation remains a standalone standard-library distribution. It never follows a URI. The resolver still needs implementation. The fixture in its examples directory exercises the proposed byte contract.
+
+[2027 implementation plan](docs/roadmap/2027.md) · [Import revisions and original pull requests](docs/roadmap/imports.json)
+
+The import records preserve the main tree and the later documentation review tree. The latter is the proposed package snapshot. Compare its Git tree ID with `git rev-parse HEAD:packages/NAME` at the migration revision. History and old revision links remain in the original repository. Review any later changes there before retiring its write path.
+
 ## Independent use
 
 From this repository:
@@ -30,7 +38,7 @@ Outside this component: Dataset processing, model execution, scheduling, or scor
 
 ## Compose
 
-Use independently, or register a pinned version in [Lab](https://github.com/alvarovillalbaa/lab). A dependency on Lab is never required. Libraries connect through declared dependencies or explicit artifact/job interfaces.
+Use independently, or register a pinned version in [Lab](https://github.com/alvarovillalbaa/ai-lab). A dependency on Lab is never required. Libraries connect through declared dependencies or explicit artifact/job interfaces.
 
 [Specification and next work](docs/specs/README.md) · [Extraction provenance](docs/provenance/lab-provenance.json)
 
